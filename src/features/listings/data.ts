@@ -2104,8 +2104,9 @@ export const listings: JobListing[] = [
     id: "datadome",
     title: "DataDome",
     websiteUrl: "https://datadome.co",
-    description: "",
-    tags: [],
+    description:
+      "Cybersecurity company providing real-time bot and agent-trust management. Uses AI to distinguish human, bot, and AI-agent traffic, protecting websites, apps, APIs, and MCP servers against scraping, account takeover, credential stuffing, DDoS, and ad fraud.",
+    tags: ["AI", "SaaS", "France"],
     extraLinks: [
       {
         label: "Careers page",
@@ -3162,8 +3163,9 @@ export const listings: JobListing[] = [
     id: "gamescribes",
     title: "GameScribes",
     websiteUrl: "https://www.gamescribes.com",
-    description: "",
-    tags: [],
+    description:
+      "Video-game localization company providing translation, audio, dubbing, and linguistic QA across roughly 50 languages and 100+ dialects. Supports studios worldwide through a network of freelance linguists, testers, and dubbing professionals.",
+    tags: ["Media", "Worldwide"],
     extraLinks: [
       {
         label: "Careers page",
@@ -7733,8 +7735,9 @@ export const listings: JobListing[] = [
     id: "semble",
     title: "Semble",
     websiteUrl: "https://www.semble.io",
-    description: "",
-    tags: [],
+    description:
+      "Healthcare practice-management and electronic-health-record platform for private providers. Helps clinics manage bookings, clinical notes, e-prescriptions, billing, patient communication, and multi-site operations in one connected system.",
+    tags: ["SaaS", "Europe"],
     extraLinks: [
       {
         label: "Careers page",
@@ -9062,8 +9065,9 @@ export const listings: JobListing[] = [
     id: "unipile",
     title: "Unipile",
     websiteUrl: "https://www.unipile.com",
-    description: "",
-    tags: [],
+    description:
+      "Unified messaging API for developers and SaaS products. Connects LinkedIn, email, WhatsApp, Instagram, Telegram, and calendars through one REST API, enabling inbox synchronization, automated outreach, and multi-channel messaging features.",
+    tags: ["AI", "SaaS", "France"],
     extraLinks: [
       {
         label: "Careers page",
