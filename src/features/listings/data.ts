@@ -2101,6 +2101,23 @@ export const listings: JobListing[] = [
     ],
   },
   {
+    id: "datadome",
+    title: "DataDome",
+    websiteUrl: "https://datadome.co",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://careers.datadome.co/en/open-positions",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/datadome",
+      },
+    ],
+  },
+  {
     id: "datagalaxy",
     title: "DataGalaxy",
     websiteUrl: "https://www.datagalaxy.com",
@@ -3138,6 +3155,23 @@ export const listings: JobListing[] = [
       {
         label: "LinkedIn",
         url: "https://www.linkedin.com/company/gameloft",
+      },
+    ],
+  },
+  {
+    id: "gamescribes",
+    title: "GameScribes",
+    websiteUrl: "https://www.gamescribes.com",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://www.gamescribes.com/join-us",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/gamescribes",
       },
     ],
   },
@@ -7696,6 +7730,23 @@ export const listings: JobListing[] = [
     ],
   },
   {
+    id: "semble",
+    title: "Semble",
+    websiteUrl: "https://www.semble.io",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://www.semble.io/careers",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/semble-health",
+      },
+    ],
+  },
+  {
     id: "seyna",
     title: "Seyna",
     websiteUrl: "https://www.seyna.eu",
@@ -9004,6 +9055,19 @@ export const listings: JobListing[] = [
       {
         label: "LinkedIn",
         url: "https://www.linkedin.com/company/unikraft-sdk",
+      },
+    ],
+  },
+  {
+    id: "unipile",
+    title: "Unipile",
+    websiteUrl: "https://www.unipile.com",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://www.unipile.com/careers",
       },
     ],
   },
