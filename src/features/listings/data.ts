@@ -1422,8 +1422,9 @@ export const listings: JobListing[] = [
     id: "centric",
     title: "Centric",
     websiteUrl: "https://www.centricsoftware.com",
-    description: "",
-    tags: [],
+    description:
+      "AI-enabled product concept-to-commercialization software for retailers, brands, and manufacturers. Offers PLM, planning and pricing, market intelligence, visual boards, and PXM (PIM, DAM, content syndication, digital shelf analytics), plus Centric AI Studio for generative product creation.",
+    tags: ["AI", "SaaS", "Worldwide"],
     extraLinks: [
       {
         label: "Careers page (Workday)",
@@ -7734,8 +7735,9 @@ export const listings: JobListing[] = [
     id: "seidor",
     title: "Seidor",
     websiteUrl: "https://www.seidor.com",
-    description: "",
-    tags: [],
+    description:
+      "Global technology consulting and IT services firm headquartered in Barcelona. Delivers SAP, cloud, AI, cybersecurity, digital transformation, and outsourcing projects, and is an SAP Global Platinum Reseller Partner.",
+    tags: ["AI", "Consulting", "ITServices", "Worldwide"],
     extraLinks: [
       {
         label: "Careers page",
