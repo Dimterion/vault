@@ -1419,6 +1419,23 @@ export const listings: JobListing[] = [
     ],
   },
   {
+    id: "centric",
+    title: "Centric",
+    websiteUrl: "https://www.centricsoftware.com",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "Careers page (Workday)",
+        url: "https://centricsoftware.wd501.myworkdayjobs.com/Centric",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/centric-software",
+      },
+    ],
+  },
+  {
     id: "cfm",
     title: "CFM",
     websiteUrl: "https://www.cfm.com",
@@ -7710,6 +7727,23 @@ export const listings: JobListing[] = [
       {
         label: "LinkedIn",
         url: "https://www.linkedin.com/company/scortex",
+      },
+    ],
+  },
+  {
+    id: "seidor",
+    title: "Seidor",
+    websiteUrl: "https://www.seidor.com",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "Careers page",
+        url: "https://www.seidor.com/talent",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/company/seidor",
       },
     ],
   },

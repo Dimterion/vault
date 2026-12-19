@@ -191,4 +191,43 @@ export const platforms: JobPlatform[] = [
       },
     ],
   },
+  {
+    id: "we_work_remotely",
+    title: "We Work Remotely",
+    websiteUrl: "https://weworkremotely.com",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
+  {
+    id: "justremote",
+    title: "JustRemote",
+    websiteUrl: "https://justremote.co",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
+  {
+    id: "google_careers",
+    title: "Google Careers",
+    websiteUrl: "https://www.google.com/about/careers",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
 ];
