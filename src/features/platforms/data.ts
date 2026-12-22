@@ -223,12 +223,13 @@ export const platforms: JobPlatform[] = [
     id: "jobteaser",
     title: "JobTeaser",
     websiteUrl: "https://www.jobteaser.com",
-    description: "",
-    tags: [],
+    description:
+      "Use JobTeaser primarily for internships, apprenticeships, and first jobs aimed at students and recent graduates in Europe. It is the career center platform integrated into over 800 European schools and universities, giving students privileged access to recruiters hiring from their institution. Browse opportunities through your school's Career Center or the public job board, and use the filters for contract type, location, and industry to narrow results. It is most valuable if you are still studying or recently graduated and want roles targeted specifically at early-career candidates.",
+    tags: ["Jobs", "Internships", "Early Career"],
     extraLinks: [
       {
-        label: "",
-        url: "",
+        label: "Career Advice",
+        url: "https://www.jobteaser.com/en/advices",
       },
     ],
   },
@@ -236,12 +237,13 @@ export const platforms: JobPlatform[] = [
     id: "toptal",
     title: "Toptal",
     websiteUrl: "https://www.toptal.com",
-    description: "",
-    tags: [],
+    description:
+      "Use Toptal primarily if you are an experienced freelancer aiming to join a curated network of top-tier talent, rather than as a traditional job board. It is an exclusive network that screens applicants rigorously and connects accepted members with clients for remote, long-term engagements. The screening process typically takes a few weeks and requires 2-3+ years of relevant experience. Once accepted, jobs come to you rather than requiring you to bid on projects. It is best suited to senior developers, designers, product managers, and consultants who want high-quality remote freelance work without the overhead of client acquisition.",
+    tags: ["Freelance", "Remote", "Curated"],
     extraLinks: [
       {
-        label: "",
-        url: "",
+        label: "Apply to Join",
+        url: "https://www.toptal.com/talent/apply",
       },
     ],
   },
@@ -249,12 +251,13 @@ export const platforms: JobPlatform[] = [
     id: "eures",
     title: "EURES (European Employment Services)",
     websiteUrl: "https://eures.europa.eu",
-    description: "",
-    tags: [],
+    description:
+      "Use EURES primarily for job searching and labour mobility across the European Union and EFTA countries. It is the official EU portal connecting jobseekers with employers across 32 European countries, with over 1,000,000 vacancies available daily. Create a EURES account and CV (based on the EUROPASS template) to make your profile visible to employers and EURES advisers, who provide personalized guidance on living and working abroad. It is especially useful if you are considering relocating within Europe and want access to official, verified listings and practical information about social security, taxation, and labour market conditions.",
+    tags: ["Jobs", "Europe", "Official"],
     extraLinks: [
       {
-        label: "",
-        url: "",
+        label: "Search Jobs",
+        url: "https://eures.europa.eu/jobseekers_en",
       },
     ],
   },
