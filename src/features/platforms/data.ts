@@ -219,4 +219,43 @@ export const platforms: JobPlatform[] = [
       },
     ],
   },
+  {
+    id: "jobteaser",
+    title: "JobTeaser",
+    websiteUrl: "https://www.jobteaser.com",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
+  {
+    id: "toptal",
+    title: "Toptal",
+    websiteUrl: "https://www.toptal.com",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
+  {
+    id: "eures",
+    title: "EURES (European Employment Services)",
+    websiteUrl: "https://eures.europa.eu",
+    description: "",
+    tags: [],
+    extraLinks: [
+      {
+        label: "",
+        url: "",
+      },
+    ],
+  },
 ];
